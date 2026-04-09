@@ -1,0 +1,6 @@
+<div *ngFor="let x of currencies">
+    <h3>{{x.name}}</h3>
+    <h3>{{x.code}}</h3>
+  <button 
+     (click)="selectCode(x)">{{x.code}}</button>
+</div>
